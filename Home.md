@@ -11,7 +11,7 @@ chosen uniformly from the family of all such subsets of size
 c*n for c>0.
 This then defines a bi-partite graph for the i-th agent as: Gi = (L U R, Ei)$.
  
-The agents are allowed to communicate via a "connectivity graph" $Gc = (V, Ec)$ where |V| = n.
+The agents are allowed to communicate via a "connectivity graph" Gc = (V, Ec) where |V| = n.
  
 The game is as follows:
 1. The agents are asked to find a matching that is both "consistent" and "optimal" : i.e. the agents should agree as much as possible on a "global" matching, and that global matching should be as close to the optimum as possible.
