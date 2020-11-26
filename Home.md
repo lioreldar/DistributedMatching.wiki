@@ -1,3 +1,4 @@
+![](https://api.army.mil/e2/c/images/2020/08/10/dccfbbcd/original.jpg)
 
 The problem concerns the ability of autonomous agents to synchronize their decisions.
  
